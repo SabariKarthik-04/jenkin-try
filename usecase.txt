@@ -1,0 +1,17 @@
+Objective
+Create a simple Next.js application that displays users and allows viewing their carts.
+Requirements
+Fetch and Display Users
+Retrieve users from: https://fakestoreapi.com/users
+Display the users in any format (list, cards, etc.).
+Show basic details such as name, or email, etc (you may keep it simple).
+User Navigation
+Each user entry must be clickable.
+Clicking a user should navigate to a page showing that user’s carts.
+Fetch and Display their Carts
+Retrieve posts from: https://fakestoreapi.com/carts
+Display only the carts belonging to the selected user.
+Show the product id and its quantity, along with the ordered time. All present in the same API.
+Expected Outcome
+A page listing all the users.
+A separate page displaying the cart of the selected user.
